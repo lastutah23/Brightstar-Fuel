@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers - Brightstar Fuel LLC</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* CAREERS PAGE SPECIFIC STYLES */
+.careers-section {
+  padding: 80px 0;
+  background: #f4f6f9;
+}
+.careers-section .section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #0c1a2c;
+}
+.careers-section p {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 50px;
+  color: #555;
+}
+
+/* Job Cards Grid */
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Job Card */
+.job-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-top: 4px solid #ffcc00;
+}
+.job-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+.job-card h3 {
+  color: #0c1a2c;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+.job-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Highlight Apply Button */
+.apply-btn {
+  display: inline-block;
+  background: #0c1a2c;
+  color: #ffcc00;
+  border: 2px solid #ffcc00;
+  padding: 14px 28px;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.apply-btn:hover {
+  background: #ffcc00;
+  color: #0c1a2c;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav" style="display:flex;align-items:center;justify-content:space-between;">
+    <!-- Logo and Company Name -->
+    <div style="display:flex;align-items:center;gap:5px;">
+      <img src="images/logo.png" alt="Brightstar Fuel" style="height:50px;">
+      <span style="color:white;font-size:18px;font-weight:bold;line-height:1;">
+        Brightstar Fuel LLC
+      </span>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="fuel-products.html">Fuel Products</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="careers-section container">
+<h2 class="section-title">Careers at Brightstar Fuel</h2>
+<p>Join a growing fuel logistics company serving the western United States. We are hiring drivers, logistics coordinators, and operations staff.</p>
+
+<div class="careers-grid">
+  <div class="job-card">
+    <h3>Fuel Truck Driver</h3>
+    <p>CDL required. Responsible for fuel transport and delivery.</p>
+  </div>
+  <div class="job-card">
+    <h3>Logistics Coordinator</h3>
+    <p>Manage delivery schedules and fleet dispatch.</p>
+  </div>
+  <div class="job-card">
+    <h3>Operations Assistant</h3>
+    <p>Support dispatch and customer coordination.</p>
+  </div>
+  <div class="job-card">
+    <h3>Fleet Maintenance Technician</h3>
+    <p>Maintain and service fuel trucks to ensure safety and efficiency.</p>
+  </div>
+</div>
+
+<div style="text-align:center;margin-top:50px;">
+  <a class="apply-btn" href="https://forms.gle/kyy1ufg5TfccwHPeA" target="_blank">
+    Apply for a Position
+  </a>
+</div>
+</section>
+
+<footer>
+<div class="container footer-grid">
+<div>
+<h3>Brightstar Fuel LLC</h3>
+<p>Reliable fuel logistics across the Western US.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="fuel-products.html">Fuel Products</a>
+<a href="coverage.html">Coverage</a>
+</div>
+<div>
+<h3>Contact</h3>
+      <p> Address: 11075 S State Street #26 </p>
+      <p>  Sandy, UT 84070</p>
+      <p>Email: brightstarfuels@gmail.com</p>
+      <p>Phone: (717) 648-2655</p>
+</div>
+<div>
+<h3>Fuel Inquiry</h3>
+<a class="btn" href="https://forms.gle/MBNigVo2mSUmiGLr8" target="_blank">Request Fuel</a>
+</div>
+</div>
+<div class="footer-bottom">© 2026 Brightstar Fuel LLC</div>
+</footer>
+
+</body>
+</html>

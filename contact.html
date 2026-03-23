@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Brightstar Fuel LLC</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* Contact Page Specific Styles */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+.contact-card {
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.map-embed {
+  width: 100%;
+  height: 300px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Buttons inside contact card */
+.contact-card .btn {
+  display: block;
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Additional Styling for multi-office info */
+.office-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.office-info {
+  margin-bottom: 15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav" style="display:flex;align-items:center;justify-content:space-between;">
+    <!-- Logo and Company Name -->
+    <div style="display:flex;align-items:center;gap:5px;">
+      <img src="images/logo.png" alt="Brightstar Fuel" style="height:50px;">
+      <span style="color:white;font-size:18px;font-weight:bold;line-height:1;">
+        Brightstar Fuel LLC
+      </span>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="fuel-products.html">Fuel Products</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="container">
+  <h2 class="section-title">Contact Us</h2>
+  
+  <!-- Head Office -->
+<div class="contact-card">
+  <h3 style="margin-bottom:15px;">Head Office</h3>
+
+  <p class="office-info">
+    <span class="office-title">Address:</span><br>
+    11075 S State Street #26<br>
+    Sandy, UT 84070
+  </p>
+
+  <p class="office-info">
+    <span class="office-title">Email:</span><br>
+    brightstarfuels@gmail.com
+  </p>
+
+  <p class="office-info">
+    <span class="office-title">Phone:</span><br>
+    (717) 648-2655
+  </p>
+</div>
+
+
+<!-- Wyoming Office -->
+<div class="contact-card">
+  <h3 style="margin-bottom:15px;">Wyoming Office</h3>
+
+  <p class="office-info">
+    <span class="office-title">Address:</span><br>
+    917 W Front St<br>
+    Rawlins, WY 82301
+  </p>
+
+  <p class="office-info">
+    <span class="office-title">Email:</span><br>
+    brightstarfuels@gmail.com
+  </p>
+
+  <p class="office-info">
+    <span class="office-title">Phone:</span><br>
+    (717) 648-2655
+  </p>
+</div>
+    <!-- Send Inquiry -->
+    <div class="contact-card">
+      <h3>Send Inquiry</h3>
+      <a class="btn" href="https://forms.gle/MBNigVo2mSUmiGLr8" target="_blank">Fuel Request Form</a>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfW_YVwEIK6HmogIpLIaTf0NPyUR-pPJw7anj4-9n4WkOMsfg/viewform?usp=sf_link" target="_blank">Career Application Form</a>
+    </div>
+  </div>
+
+  <h3>Our Location</h3>
+  <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.738690558946!2d-111.89104798459435!3d40.760779379326816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87528e3b45d20e17%3A0x8a3e70c25b7cd81d!2sSalt%20Lake%20City%2C%20UT%2084101!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<footer>
+<div class="container footer-grid">
+  <div>
+    <h3>Brightstar Fuel LLC</h3>
+    <p>Reliable fuel supply solutions for industries, fleets, and commercial clients.</p>
+  </div>
+  <div>
+    <h3>Quick Links</h3>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="fuel-products.html">Fuel Products</a>
+    <a href="coverage.html">Coverage</a>
+  </div>
+  <div>
+    <h3>Contact</h3>
+      <p> Address: 11075 S State Street #26 </p>
+      <p>  Sandy, UT 84070</p>
+      <p>Email: brightstarfuels@gmail.com</p>
+      <p>Phone: (717) 648-2655</p> 
+      </div>
+  <div>
+    <h3>Inquiry</h3>
+    <a class="btn" href="https://forms.gle/MBNigVo2mSUmiGLr8" target="_blank">Fuel Request Form</a>
+  </div>
+</div>
+<div class="footer-bottom">© 2026 Brightstar Fuel LLC</div>
+</footer>
+
+</body>
+</html>
